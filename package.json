@@ -1,0 +1,25 @@
+{
+  "name": "remotion",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render Outro src/index.tsx out/video.mp4",
+    "render": "remotion render",
+    "preview": "remotion preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@remotion/cli": "^4.0.435",
+    "@remotion/core": "^1.0.0-y.46",
+    "@remotion/renderer": "^4.0.435",
+    "three": "^0.183.2"
+  }
+}
